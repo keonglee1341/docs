@@ -131,3 +131,26 @@ For each proposed legal update:
 | Next review | Quarterly legal-source scan; annual full review after approval |
 
 **Disclaimer:** This register is a research and governance aid, not legal advice, a complete legal opinion, a licence assessment or evidence of compliance. AGC portal materials may include online updated texts that are not themselves authentic printed Gazette copies; consult the official Gazette and qualified counsel for authoritative legal reliance. No private entity may represent this register as a government directive or court / AGC instruction.
+
+## 8. Constitutional reform monitoring — Attorney General / Public Prosecutor separation
+
+**Review note added: 12 December 2026.**
+
+The Constitution (Amendment) (No. 2) Bill 2026 (D.R.5/2026), which proposes amendments concerning separation of the Attorney General's legal-adviser role from the Public Prosecutor's prosecutorial role, must be recorded as a **Bill / proposed reform, not enacted law**, unless and until the official parliamentary record, enacted Act and commencement Gazette establish otherwise.
+
+The Parliament of Malaysia's Bills portal records D.R.5/2026 as first read on 23 February 2026 and referred to the Special Select Committee on 3 March 2026. Public reporting on 9 December 2026 states that the proposed amendments were deferred for further process and were expected to be presented to the Conference of Rulers and retabled in Parliament in 2027. This later report is contextual information only; counsel must confirm the latest official parliamentary and Gazette status before reliance.
+
+**Current policy treatment at this review cut-off:**
+- Do not describe the proposed separation as already implemented.
+- Do not attribute the proposed Public Prosecutor appointment or powers under the Bill to an office-holder under the current Constitution.
+- Continue to assess the operative Federal Constitution and applicable written law, including Article 145, as amended and commenced at the relevant date.
+- Monitor any revised Bill, parliamentary passage, assent, publication, commencement notification, transitional provisions and consequential legislation.
+- If enacted, update the legal register only after checking the authentic Act and commencement instrument, and obtain counsel's advice on the commencement and transition of each provision.
+
+**Official / supporting sources for monitoring:**
+- Parliament of Malaysia — Bills portal (D.R.5/2026): https://www.parlimen.gov.my/bills-dewan-rakyat.html?lang=en&str=gig&uweb=dr
+- Parliament of Malaysia — D.R.11/2026 Select Committee report / proposed Bill text: https://parlimen.gov.my/ipms/eps/2026-06-22/DR.11.2026%20-%20DR11.2026.pdf
+- Attorney General's Chambers — Federal Constitution reprint: https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Federal%20Constitution%20%28Reprint%202020%29.pdf
+- Contextual reporting on 9 December 2026 deferral: https://www.malaysiakini.com/news/916142-ag-pp-separation-delay-not-a-failure-or-change-in-govt-stance-azalina
+
+**Counsel verification required:** Confirm the latest parliamentary status and any Gazette publication immediately before Board adoption or external reliance. This monitoring note is not a legal opinion.
