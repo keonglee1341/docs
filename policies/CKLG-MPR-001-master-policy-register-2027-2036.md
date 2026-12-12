@@ -1,7 +1,7 @@
 # CK LEE GLOBAL — Master Policy Register 2027–2036
 
 **Document ID:** CKLG-MPR-001  
-**Version:** 1.0 (Draft for review)  
+**Version:** 1.1 (Draft for review)  
 **Policy period:** 1 January 2027 – 31 December 2036  
 **Owner:** Proposed Board / authorised governing body (appointment pending)  
 **Status:** Draft register; not approved, not legislation, and not evidence of government endorsement.
@@ -33,6 +33,7 @@ The register is an internal planning document for a private organisation. It doe
 | CKLG-GHSEC-001-IRC | Independent Review Checklist | `policies/CKLG-GHSEC-001-independent-review-checklist.md` | Draft / review required |
 | CKLG-GHSEC-002 | Political Neutrality, Public Authority Firewall and Accountability Policy | `policies/CKLG-GHSEC-002-political-neutrality-public-authority-firewall.md` | Draft / review required |
 | CKLG-MPR-001 | Master Policy Register 2027–2036 | `policies/CKLG-MPR-001-master-policy-register-2027-2036.md` | Draft / review required |
+| CKLG-LEG-008 | Malaysia Legal and Regulatory Register (review cut-off 12 Dec 2026) | `policies/CKLG-LEG-008-malaysia-legal-regulatory-register-dec-2026.md` | Draft / counsel verification required |
 
 The status labels above describe repository drafting status only. They do not indicate approval, implementation, certification or legal compliance.
 
@@ -55,7 +56,11 @@ The following are proposed workstreams, not policies already adopted. Each requi
 | CKLG-INV-013 | Investment Research and Market Conduct | Research-only boundaries unless separately authorised and licensed; no unauthorised trading or advice | Planned |
 | CKLG-ESG-014 | Social Impact and Responsible Operations | Measurable outcomes, safeguards, transparent funding and impact reporting | Planned |
 
-## 5. Mandatory review and approval gates
+## 5. Legal change-monitoring update — 12 December 2026
+
+The repository now includes CKLG-LEG-008, a source-linked Malaysia legal and regulatory register. It records commencement status for the PDPA amendment (phased 2025), AMLA amendment Act A1761 (1 March 2026), Whistleblower Protection amendment Act A1777 (15 January 2026), Online Safety Act 2025 (1 January 2026), Cyber Security Act 2024 (26 August 2024), Cybercrimes Act 2026 (Act 889; not yet in force at the review cut-off), and Witness Protection amendment Act A1797 (scheduled 15 January 2027). The register distinguishes operative law from future commencement and requires counsel verification before adoption.
+
+## 6. Mandatory review and approval gates
 
 No policy should be marked **Approved** or **Effective** until the following are evidenced:
 
@@ -68,7 +73,7 @@ No policy should be marked **Approved** or **Effective** until the following are
 7. **Publication and training:** the controlled version is published to the appropriate audience and relevant personnel receive training.
 8. **Effectiveness review:** implementation evidence, incidents, exceptions and remediation are reviewed on the defined cycle.
 
-## 6. Policy lifecycle and status definitions
+## 7. Policy lifecycle and status definitions
 
 - **Planned:** subject identified; drafting has not been completed.
 - **Draft:** text prepared; not approved and not binding as an adopted organisational policy.
@@ -79,7 +84,7 @@ No policy should be marked **Approved** or **Effective** until the following are
 
 A GitHub commit or pull-request merge is a document-control event only. It is not, by itself, Board approval, legal validation, regulatory authorisation or implementation.
 
-## 7. Core safeguards applying across the framework
+## 8. Core safeguards applying across the framework
 
 - Maintain political neutrality and do not act for or against a political party or candidate in the organisation's institutional capacity.
 - Do not claim authority over Parliament, courts, prosecutors, police, armed forces, election administrators, regulators, ministries, public servants or local authorities.
@@ -90,15 +95,15 @@ A GitHub commit or pull-request merge is a document-control event only. It is no
 - Do not represent a proposed title, brand, digital signature, document or private appointment as a state honour, official credential, government appointment or legally authenticated signature without the required lawful process.
 - Protect personal and confidential information; share it only with proper authority, lawful basis and appropriate safeguards.
 
-## 8. Exceptions, incidents and corrective action
+## 9. Exceptions, incidents and corrective action
 
 Any exception must be documented, risk-assessed, time-limited, approved by an authorised person and reported to the appropriate oversight function. Suspected misconduct or control failure must be escalated through lawful internal channels, preserved with an audit trail and referred to competent authorities where legally required. No policy may obstruct a lawful investigation, court order, regulator request or statutory reporting duty.
 
-## 9. Register maintenance
+## 10. Register maintenance
 
 The document controller should maintain a change log recording the policy ID, version, owner, reviewer, approval authority, resolution reference, approval date, effective date, next review date and superseded version. Missing information must remain marked **Pending** rather than inferred.
 
-## 10. Approval record — pending
+## 11. Approval record — pending
 
 | Approval item | Required entry |
 |---|---|
