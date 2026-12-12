@@ -207,3 +207,26 @@ The following are starting points for counsel's verification, not substitutes fo
 ## Appendix B — Adoption limitation
 
 This document is a governance draft prepared for review. It is not a legal opinion, statutory instrument, court filing, regulator submission, licence, certificate, government directive or evidence of approval. Any public or external representation must accurately state its draft/adoption status.
+
+## Appendix C — Constitutional reform monitoring and institutional boundaries
+
+**Status note added 12 December 2026 — draft for legal review.**
+
+The Constitution (Amendment) (No. 2) Bill 2026 (D.R.5/2026), proposing changes related to the separation of the Attorney General and Public Prosecutor roles, is to be treated as a **pending legislative proposal**, not as operative law, unless and until its enactment and commencement are verified from official sources. The Parliament of Malaysia Bills portal records the Bill as referred to the Special Select Committee on 3 March 2026. Public reporting dated 9 December 2026 describes further deferral and a proposed continuation of the process in 2027. Counsel must verify the latest official status.
+
+Until any relevant amendment is enacted and commenced:
+1. Apply the Federal Constitution and written law actually in force at the relevant time, including Article 145 as applicable.
+2. Do not represent the proposed Public Prosecutor office, proposed appointment safeguards or proposed constitutional powers as already established by the Bill.
+3. Do not use a private organisation, council, bureau, committee, company or policy to exercise, imitate or direct judicial, prosecutorial, police, regulatory or other public powers.
+4. A private legal-policy or justice-research unit may conduct research, education, lawful advocacy, document preparation and referrals only within its lawful competence. It is not a court, prosecution service, law-enforcement body, regulator, statutory legal-aid authority or government department.
+5. Any court proceeding, legal representation, complaint or referral must follow applicable standing, professional qualification, authorisation, procedural and confidentiality requirements. Only appropriately authorised legal practitioners may provide reserved legal services or represent parties where the law requires.
+6. Communications to courts, the Attorney General's Chambers, Public Prosecutor, police, regulators or other public bodies must be factual, properly authorised and submitted through lawful channels. No internal resolution or instruction may seek to dictate a judicial outcome, compel prosecution or interfere with an independent statutory decision.
+7. Reassess this policy if a constitutional amendment is enacted, commenced or materially revised; record the relevant Act, Gazette notice, effective date, transitional rules and counsel's advice.
+
+**Sources for legal review:**
+- Federal Constitution, Part IX and Article 145, AGC reprint: https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Federal%20Constitution%20%28Reprint%202020%29.pdf
+- Parliament of Malaysia, Bills portal — D.R.5/2026: https://www.parlimen.gov.my/bills-dewan-rakyat.html?lang=en&str=gig&uweb=dr
+- Parliament of Malaysia, Select Committee report and proposed Bill text: https://parlimen.gov.my/ipms/eps/2026-06-22/DR.11.2026%20-%20DR11.2026.pdf
+- Malaysian Bar, admission and Legal Profession Act 1976 overview: https://www.malaysianbar.org.my/article/members/become-a-member/admission/admission
+
+This appendix is a private governance safeguard, not legal advice, legislation, an appointment, a licence or a grant of public authority. Qualified Malaysian counsel must verify the current law and applicability before adoption.
