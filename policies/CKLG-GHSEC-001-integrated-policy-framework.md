@@ -1,7 +1,7 @@
 # Integrated Policy Framework
 ## CK LEE GLOBAL — Policy Suite 2027
 **Document ID:** CKLG-GHSEC-001  
-**Version:** 0.1 — Draft for review  
+**Version:** 0.2 — Draft for review  
 **Prepared:** 12 December 2026  
 **Repository:** keonglee1341/docs  
 **Status:** Proposed; not approved or legally certified
@@ -170,11 +170,22 @@ Before this framework is treated as operational, the adopting entity must:
 
 Review at least annually and after material changes to law, business activity, systems, incidents or organisational structure.
 
-## 15. Malaysia legal review register — verify before adoption
+## 15. Malaysia legal review register — updated 12 December 2026
 
-The Malaysian legal review should consider, where relevant and in force as at the adoption date, the Personal Data Protection Act 2010 and amendments, the Cyber Security Act 2024, the Computer Crimes Act 1997, the Communications and Multimedia Act 1998, the Malaysian Anti-Corruption Commission Act 2009, the Anti-Money Laundering, Anti-Terrorism Financing and Proceeds of Unlawful Activities Act 2001, the Companies Act 2016, applicable financial-services and capital-markets legislation, employment laws, tax laws, sanctions requirements and relevant subsidiary legislation, guidelines and licence conditions.
+The detailed, source-linked register is maintained in `policies/CKLG-LEG-008-malaysia-legal-regulatory-register-dec-2026.md` and must be read with this framework.
 
-This is a scoping list, not a legal opinion or exhaustive statement of applicable law. Qualified Malaysian counsel must verify current consolidated texts, commencement dates, amendments, regulations, regulator guidance and the entity's actual activities. Other jurisdictions require separate local-law review.
+Priority changes verified against official sources at the review cut-off include:
+- Personal Data Protection Act 2010 (Act 709), as amended by Act A1727, with phased commencement on 1 January, 1 April and 1 June 2025.
+- AMLA 2001 (Act 613), as amended by Act A1761, in force from 1 March 2026.
+- Whistleblower Protection Act 2010 (Act 711), as amended by Act A1777, in force from 15 January 2026.
+- Cyber Security Act 2024 (Act 854), in force from 26 August 2024.
+- Online Safety Act 2025 (Act 866), in force from 1 January 2026, with subsequent subsidiary instruments listed by AGC.
+- Cybercrimes Act 2026 (Act 889), assented to 1 December 2026 and published 11 December 2026, but **not yet in force** as at 12 December 2026. Track its commencement Gazette; do not treat it as operative law before commencement.
+- Witness Protection (Amendment) Act 2026 (Act A1797), with commencement recorded for 15 January 2027; track as a future commencement.
+
+The legal register also scopes the Federal Constitution, courts and procedure, AGC/public prosecution boundaries, Companies Act 2016, MACC Act 2009, sector-specific financial legislation, employment, tax and relevant subsidiary legislation. Applicability must be determined entity-by-entity and activity-by-activity.
+
+This is a scoping and change-monitoring list, not a legal opinion or exhaustive statement of applicable law. Qualified Malaysian counsel must verify official Gazette texts, commencement dates, transitional provisions, current regulator guidance and the entity's actual activities. The AGC portal notes that online updated texts are not necessarily authentic printed Gazette copies; obtain authoritative materials for legal proceedings and formal reliance. Other jurisdictions require separate local-law review.
 
 ## 16. Document control
 
