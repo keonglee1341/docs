@@ -192,7 +192,7 @@ This is a scoping and change-monitoring list, not a legal opinion or exhaustive 
 | Field | Value |
 |---|---|
 | Document ID | CKLG-GHSEC-001 |
-| Version | 0.1 Draft |
+| Version | 0.2 Draft |
 | Prepared date | 12 December 2026 |
 | Policy owner | Pending appointment |
 | Legal review | Pending |
