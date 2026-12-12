@@ -9,6 +9,8 @@
 
 - [ ] Confirm the adopting legal entity's exact registered name, registration status, jurisdiction and business activities.
 - [ ] Identify applicable Malaysian laws, subsidiary legislation, commencement dates, regulator guidelines and licence conditions as at the proposed effective date.
+- [ ] Assess the Competition (Amendment) Act 2026 (Act A1800) and Competition Commission (Amendment) Act 2026 (Act A1801), recorded by AGC as commencing 1 December 2026, where the entity's activities may be affected.
+- [ ] Re-check the AGC status and commencement instrument for the Cybercrimes Act 2026 (Act 889); do not infer commencement from publication or an unrelated generic Gazette listing.
 - [ ] Determine whether any proposed activity is regulated (including banking, lending, payment services, deposit-taking, securities, investment advice, remittance, digital assets or credit reporting).
 - [ ] Confirm required licences, registrations, approvals, contractual permissions and cross-border restrictions before any regulated activity begins.
 - [ ] Review privacy notices, lawful bases, data-subject rights, retention, breach notification and cross-border transfers.
