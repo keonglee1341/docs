@@ -22,6 +22,8 @@ The Attorney General's Chambers (AGC) Federal Legislation portal should be check
 | Online Safety Act 2025 (Act 866) | AGC records commencement on 1 Jan 2026 and subsequent 2026 subsidiary instruments. | Assess applicability to any online service/provider activity; map relevant duties and regulations before launch. |
 | Cybercrimes Act 2026 (Act 889) | AGC portal records assent 1 Dec 2026 and publication 11 Dec 2026; **not yet in force** as at 12 Dec 2026. | Track commencement Gazette and transitional provisions. Do not describe Act 889 as currently operative before commencement. |
 | Witness Protection (Amendment) Act 2026 (Act A1797) | AGC amendment list records commencement date 15 Jan 2027. | Track future commencement; do not apply before operative date. |
+| Competition (Amendment) Act 2026 (Act A1800) | AGC amendment register records commencement on 1 Dec 2026. | Review competition-law exposure, agreements, market conduct, dominance and merger / acquisition implications with Malaysian competition counsel. |
+| Competition Commission (Amendment) Act 2026 (Act A1801) | AGC amendment register records commencement on 1 Dec 2026. | Review the Competition Commission's amended framework, procedures and enforcement implications with Malaysian competition counsel. |
 
 Official sources:
 - AGC Federal Legislation portal and amendment register: https://lom.agc.gov.my/ and https://lom.agc.gov.my/principal-act.php?type=amendment
@@ -30,6 +32,7 @@ Official sources:
 - AGC Act 854: https://lom.agc.gov.my/ (search “Act 854”)
 - AGC Act 866: https://lom.agc.gov.my/ (search “Act 866”)
 - AGC Act 889: https://lom.agc.gov.my/ (search “Act 889”)
+- AGC amendment register for Acts A1800 and A1801: https://lom.agc.gov.my/principal-act.php?type=amendment
 
 ## 3. Core legal domains to map for each adopting entity
 
@@ -63,6 +66,9 @@ The following are a scoping checklist. Add subsidiary legislation, regulator gui
 
 ### E. Regulated financial and commercial activities
 Where relevant, assess Financial Services Act 2013, Islamic Financial Services Act 2013, Money Services Business Act 2011, Capital Markets and Services Act 2007, Securities Commission Act 1993, Payment Systems Act / applicable payment legislation, Credit Reporting Agencies Act 2010, Consumer Protection Act 1999, Hire-Purchase Act 1967, and BNM / SC / other regulator instruments.
+
+### F. Competition and market conduct
+Assess the Competition Act 2010 as amended by the Competition (Amendment) Act 2026 (Act A1800), and the Competition Commission Act 2010 as amended by the Competition Commission (Amendment) Act 2026 (Act A1801). AGC's amendment register records both amendments as commencing on 1 December 2026. Counsel should assess applicability, transitional provisions, prohibited agreements, abuse of dominance, merger / acquisition controls where applicable, investigation powers and current MyCC guidance. Do not infer that every entity or transaction is in scope without a fact-specific assessment.
 No entity may assume that a corporate registration or internal policy authorises deposit-taking, banking, lending, payment services, remittance, securities dealing, investment advice, fund management, credit reporting or digital-asset activities.
 
 ### F. Employment, tax, procurement and sector regulation
