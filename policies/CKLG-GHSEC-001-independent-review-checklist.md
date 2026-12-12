@@ -16,6 +16,12 @@
 - [ ] Review employment, whistleblowing, evidence preservation, litigation hold, records retention and contract provisions.
 - [ ] Record legal qualifications, gaps, required amendments and the jurisdictions covered.
 - [ ] Confirm the document does not imply government endorsement, statutory authority, licence or regulatory approval.
+- [ ] Verify the current AGC Federal Legislation portal and Gazette for amendments, commencement notifications and subsidiary legislation as at the review date.
+- [ ] Specifically assess Act A1727 (PDPA amendments), Act A1761 (AMLA amendment; in force 1 March 2026), Act A1777 (Whistleblower Protection amendment; in force 15 January 2026), Act 854 (Cyber Security Act), Act 866 (Online Safety Act; in force 1 January 2026), Act 889 (Cybercrimes Act 2026; not yet in force as at 12 December 2026), and Act A1797 (Witness Protection amendment; scheduled 15 January 2027).
+- [ ] Distinguish enacted, gazetted, commenced and not-yet-in-force provisions; record the relevant P.U. (B) commencement notice.
+- [ ] Confirm court venue, standing, procedural rules, limitation periods and authorised representation before any court filing.
+- [ ] Confirm AGC / public-authority communications use verified official channels and do not purport to direct prosecutorial or judicial decisions.
+- [ ] Record source URLs, access date, counsel interpretation, entity applicability and implementation owner in CKLG-LEG-008.
 
 **Reviewer / firm:** [PENDING]  
 **Scope and jurisdictions:** [PENDING]  
