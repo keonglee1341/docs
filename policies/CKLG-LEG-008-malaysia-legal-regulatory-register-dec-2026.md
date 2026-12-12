@@ -71,7 +71,7 @@ Where relevant, assess Financial Services Act 2013, Islamic Financial Services A
 Assess the Competition Act 2010 as amended by the Competition (Amendment) Act 2026 (Act A1800), and the Competition Commission Act 2010 as amended by the Competition Commission (Amendment) Act 2026 (Act A1801). AGC's amendment register records both amendments as commencing on 1 December 2026. Counsel should assess applicability, transitional provisions, prohibited agreements, abuse of dominance, merger / acquisition controls where applicable, investigation powers and current MyCC guidance. Do not infer that every entity or transaction is in scope without a fact-specific assessment.
 No entity may assume that a corporate registration or internal policy authorises deposit-taking, banking, lending, payment services, remittance, securities dealing, investment advice, fund management, credit reporting or digital-asset activities.
 
-### F. Employment, tax, procurement and sector regulation
+### G. Employment, tax, procurement and sector regulation
 Map Employment Act 1955 and applicable Sabah/Sarawak labour ordinances, Industrial Relations Act 1967, Occupational Safety and Health Act 1994, EPF Act 1991, SOCSO legislation, Income Tax Act 1967, SST legislation, Customs Act 1967, competition law, environmental law, sector-specific permits and procurement obligations relevant to actual operations.
 
 ## 4. Court, AGC and complaint / filing boundaries
