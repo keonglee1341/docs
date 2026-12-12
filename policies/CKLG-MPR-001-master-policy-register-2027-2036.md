@@ -17,7 +17,7 @@ The register is an internal planning document for a private organisation. It doe
 | Field | Register entry |
 |---|---|
 | Register ID | CKLG-MPR-001 |
-| Version | 1.0 |
+| Version | 1.1 (Draft for review) |
 | Effective date | Pending formal approval |
 | Review cycle | At least annually, and upon material legal, regulatory, operational or risk change |
 | Policy owner | Pending Board / governing-body designation |
@@ -34,6 +34,7 @@ The register is an internal planning document for a private organisation. It doe
 | CKLG-GHSEC-002 | Political Neutrality, Public Authority Firewall and Accountability Policy | `policies/CKLG-GHSEC-002-political-neutrality-public-authority-firewall.md` | Draft / review required |
 | CKLG-MPR-001 | Master Policy Register 2027–2036 | `policies/CKLG-MPR-001-master-policy-register-2027-2036.md` | Draft / review required |
 | CKLG-LEG-008 | Malaysia Legal and Regulatory Register (review cut-off 12 Dec 2026) | `policies/CKLG-LEG-008-malaysia-legal-regulatory-register-dec-2026.md` | Draft / counsel verification required |
+| CKLG-LEG-009 | Malaysia Legal Compliance Master Policy 2027–2036 | `policies/CKLG-LEG-009-malaysia-legal-compliance-master-policy-2027-2036.md` | Draft / counsel and entity-specific review required |
 
 The status labels above describe repository drafting status only. They do not indicate approval, implementation, certification or legal compliance.
 
@@ -48,7 +49,6 @@ The following are proposed workstreams, not policies already adopted. Each requi
 | CKLG-CMP-005 | Anti-Bribery, Corruption and AML/CFT | Risk-based controls, due diligence, reporting and lawful cooperation | Planned |
 | CKLG-FIN-006 | Financial Controls and Fund Segregation | Authorised signatories, reconciliations, source-of-funds checks and audit trail | Planned |
 | CKLG-PRV-007 | Privacy, Data Governance and Cybersecurity | Lawful purpose, minimisation, access control, retention and incident response | Planned |
-| CKLG-LEG-008 | Legal and Regulatory Compliance | Jurisdiction register, licence checks, legal review and change monitoring | Planned |
 | CKLG-HR-009 | Human Resources, Conduct and Whistleblowing | Fair employment, non-retaliation, conduct standards and grievance channels | Planned |
 | CKLG-PRC-010 | Procurement and Third-Party Management | Competitive procurement, due diligence, conflict declarations and contract controls | Planned |
 | CKLG-RSK-011 | Enterprise Risk and Business Continuity | Risk ownership, registers, escalation, continuity and recovery testing | Planned |
@@ -58,7 +58,7 @@ The following are proposed workstreams, not policies already adopted. Each requi
 
 ## 5. Legal change-monitoring update — 12 December 2026
 
-The repository now includes CKLG-LEG-008, a source-linked Malaysia legal and regulatory register. It records commencement status for the PDPA amendment (phased 2025), AMLA amendment Act A1761 (1 March 2026), Whistleblower Protection amendment Act A1777 (15 January 2026), Online Safety Act 2025 (1 January 2026), Cyber Security Act 2024 (26 August 2024), Cybercrimes Act 2026 (Act 889; not yet in force at the review cut-off), and Witness Protection amendment Act A1797 (scheduled 15 January 2027). The register distinguishes operative law from future commencement and requires counsel verification before adoption.
+The repository includes CKLG-LEG-008 (Malaysia Legal and Regulatory Register) and CKLG-LEG-009 (Malaysia Legal Compliance Master Policy). The legal register records selected commencement statuses and now includes the Competition (Amendment) Act 2026 (Act A1800) and Competition Commission (Amendment) Act 2026 (Act A1801), both recorded by AGC as commencing 1 December 2026. Act 889 remains marked not yet in force at the 12 December 2026 review cut-off, subject to counsel rechecking the official commencement instrument. All applicability and interpretation require qualified counsel review before adoption.
 
 ## 6. Mandatory review and approval gates
 
