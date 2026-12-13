@@ -16,6 +16,12 @@
           "index",
           "quickstart"
         ]
+      },
+      {
+        "group": "Indonesia Development",
+        "pages": [
+          "policies/indonesia-community-respect-diplomatic-protocol"
+        ]
       }
     ],
     "global": {
