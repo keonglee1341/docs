@@ -7,7 +7,7 @@
   "navigation": {
     "pages": [
       {"group": "Getting Started", "pages": ["index", "quickstart"]},
-      {"group": "Imperial Governance", "pages": ["imperial-ruler-power-governance"]}
+      {"group": "Imperial Governance", "pages": ["imperial-ruler-power-governance", "imperial-ruler-tang-heritage-trust-policy"]}
     ],
     "global": {"anchors": [{"anchor": "Documentation", "href": "https://mintlify.com/docs", "icon": "book-open-cover"}]}
   },
