@@ -16,6 +16,18 @@
           "index",
           "quickstart"
         ]
+      },
+      {
+        "group": "Global Governance",
+        "pages": [
+          "global-constitutional-framework"
+        ]
+      },
+      {
+        "group": "Lee Family Legacy",
+        "pages": [
+          "lee-family-30-year-legacy"
+        ]
       }
     ],
     "global": {
