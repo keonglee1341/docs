@@ -3,7 +3,9 @@
 
 **Status:** Draf dasar dalaman untuk semakan  
 **Tarikh:** 18 Disember 2026  
-**Pemilik cadangan:** GEM / Foreign Ambassador Programme  
+**Identiti Pengasas / Penaja Dasar:** @KEONGLEE7 (identiti jenama/dokumen; pengesahan undang-undang berasingan)  
+**Nama undang-undang untuk pengesahan:** LEE CHEE KEONG (tertakluk pengesahan identiti dan kuasa korporat)  
+**Pemilik operasi cadangan:** GEM / Foreign Ambassador Programme  
 **Klasifikasi:** Private & Confidential — tertakluk kepada kawalan akses dan undang-undang
 
 > **Penting:** Dokumen ini ialah cadangan tadbir urus bagi sebuah inisiatif swasta. Ia tidak melantik sesiapa sebagai duta negara, diplomat Malaysia, wakil kerajaan atau pemegang kuasa awam. Sebarang gelaran rasmi diplomatik, akreditasi atau fungsi konsular hanya boleh diberikan oleh pihak berkuasa negara yang berkenaan mengikut undang-undang dan prosedur rasmi.
@@ -84,3 +86,21 @@ Bagi setiap individu, pasukan pematuhan hendaklah mengesahkan identiti dan peran
 
 ## 9. Penafian
 Dokumen ini bukan nasihat undang-undang, bukan laporan siasatan, bukan pengesahan fakta mengenai mana-mana individu, dan bukan kenyataan kerajaan Malaysia atau negara lain. Semakan hendaklah mematuhi undang-undang privasi, fitnah, perlindungan data, AML/CFT, sekatan, anti-rasuah dan peraturan ejen asing/lobi yang terpakai. Dapatkan semakan peguam berkelayakan sebelum digunakan secara luaran.
+
+
+## 10. Identiti pengasas, penaja dasar dan pengesahan tandatangan
+
+- Identiti paparan dan penjenamaan dokumen: **@KEONGLEE7**.
+- Nama undang-undang yang dicadangkan untuk rekod tandatangan: **LEE CHEE KEONG**, tertakluk kepada pengesahan identiti, kapasiti dan kuasa menandatangani.
+- Peranan: Pengasas / Penaja Dasar yang dicadangkan; peranan ini tidak menggantikan kuasa Lembaga Pengarah, pegawai pematuhan atau pihak berkuasa awam.
+- Kelulusan dasar dan pelantikan wakil hendaklah mengikut perlembagaan organisasi, resolusi Lembaga, undang-undang dan matriks kuasa yang sah.
+- Logo, nama paparan atau imej tandatangan @KEONGLEE7 tidak dengan sendirinya menjadi tandatangan elektronik yang sah atau bukti identiti. Untuk tandatangan yang mengikat, gunakan proses pengesahan identiti dan tandatangan elektronik/digital yang memenuhi undang-undang terpakai.
+
+**Ruang pengesahan pengasas / penaja dasar**
+
+Nama paparan: @KEONGLEE7  
+Nama undang-undang: LEE CHEE KEONG (untuk pengesahan)  
+Jawatan / kapasiti: Pengasas / Penaja Dasar — tertakluk dokumen korporat  
+Tandatangan: ______________________________  
+Tarikh: __________________  
+Pengesahan identiti / kaedah tandatangan: ______________________________
