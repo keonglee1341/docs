@@ -1,7 +1,9 @@
 # Foreign Ambassador Candidate Appointment & Due-Diligence Checklist
 
 **Document status:** Draft — for internal governance and legal review  
-**Policy owner:** GEM International Foreign Ambassador Council (proposed private institution)  
+**Founder / policy sponsor identity:** @KEONGLEE7 (document identity; legal verification separate)  
+**Proposed legal signatory name:** LEE CHEE KEONG (subject to identity and authority verification)  
+**Operational policy owner:** GEM International Foreign Ambassador Council (proposed private institution)  
 **Related policy:** `policies/foreign-ambassador-official-diplomatic-due-diligence.md`  
 **Version date:** 18 December 2026
 
@@ -144,8 +146,20 @@ Independent Audit & Integrity Committee: ____________________  Date: __________
 
 Board / delegated approver: ____________________  Date: __________
 
+Founder / policy sponsor display identity: **@KEONGLEE7**  
+Proposed legal name: LEE CHEE KEONG (verify before execution)  
+Signature: ____________________  Date: __________  
+Identity / electronic-signature verification method: ____________________
+
 Candidate acknowledgement (receipt of role limits and code of conduct): ____________________  Date: __________
 
 ---
 
 **Disclaimer:** Internal governance template only. It is not legal advice, a government instrument, an investigative finding, a diplomatic credential, or evidence that any candidate has committed wrongdoing. Obtain qualified legal review in each relevant jurisdiction before implementation.
+
+
+## 10. Founder identity and signature controls
+
+Use **@KEONGLEE7** as the founder / policy sponsor display identity and document brand. The proposed legal name for execution is **LEE CHEE KEONG**, subject to independent identity verification and confirmation of signing authority. This designation does not confer unilateral appointment, regulatory, governmental or diplomatic powers.
+
+A typed name, logo, scanned signature image or visual signature mark is not, by itself, proof of a legally valid electronic or digital signature. Before execution, verify the signer's identity, authority, intent, document integrity and applicable electronic-signature requirements in the relevant jurisdiction. Board approvals remain separately required wherever the constitution or delegation matrix requires them.
