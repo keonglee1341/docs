@@ -21,7 +21,8 @@
         "group": "Polisi dan tadbir urus",
         "pages": [
           "policies/cadangan-mou-malaysian-bar",
-          "policies/keonglee7-digital-certificate"
+          "policies/keonglee7-digital-certificate",
+          "policies/kerangka-undang-undang-fraud-scam-cek-saham-2020-2027"
         ]
       }
     ],
@@ -64,7 +65,6 @@
       "chatgpt",
       "claude",
       "perplexity",
-      "mcp",
       "cursor",
       "vscode"
     ]
