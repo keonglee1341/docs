@@ -179,3 +179,28 @@ It supports equal application of financial controls across political affiliation
 - **Planning period:** 2026–2030
 - **Status:** Not submitted; not approved; not an official government document
 - **Review required:** Legal, policy, accounting, data-protection, cybersecurity and feasibility review
+
+## 11. National Financial Protection Principle — Malaysia 2027–2050
+
+**Proposed national principle:** Public finance is a trust held for the people of Malaysia and future generations. Every ringgit of public money should be managed lawfully, prudently, transparently and accountably.
+
+### Core commitments
+
+1. **Complete financial records:** Record public revenue, expenditure, assets, liabilities, guarantees and commitments with traceable supporting documents.
+2. **Public-interest spending:** Prioritise lawful and approved spending that supports essential services, economic resilience and public welfare.
+3. **Prudent debt management:** Assess the purpose, affordability, cost, risks and repayment implications of public borrowing and guarantees.
+4. **Verified payroll and claims:** Pay salaries, allowances and claims only where eligibility, official purpose, authorisation and supporting evidence are established under applicable law.
+5. **Integrity and leakage prevention:** Strengthen internal controls, independent audit, procurement transparency and timely investigation of exceptions.
+6. **Separation of public and party funds:** Keep government resources and political-party finances institutionally and financially separate, with any public funding governed by clear law and disclosure rules.
+7. **Public accountability:** Publish accurate, understandable financial reports to the extent permitted by law, while protecting personal, confidential and security-sensitive information.
+8. **Intergenerational responsibility:** Consider the long-term fiscal impact of spending, borrowing, asset maintenance and contingent liabilities.
+
+### Implementation safeguards
+
+- This is a proposed policy principle, not an enacted national policy or government directive.
+- Any adoption must be assessed by the competent authorities and aligned with the Federal Constitution, legislation, fiscal rules and approved budgets.
+- Financial oversight must respect the distinct statutory roles of JANM, MOF, the National Audit Department, Parliament and other competent bodies.
+- No individual, political party or private organisation may exercise public financial authority merely by endorsing this proposal.
+- Performance indicators and targets must be established from verified baselines and must not replace sound judgement or due process.
+
+**Proposed guiding statement:** “Wang negara ialah amanah rakyat. Setiap ringgit mesti mempunyai tujuan yang sah, rekod yang lengkap, kelulusan yang betul dan akauntabiliti yang boleh diaudit.”
