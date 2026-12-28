@@ -1,0 +1,1 @@
+transaction_id,transaction_date,transaction_type,project_code,department,counterparty_reference,description,currency,gross_amount,tax_amount,net_amount,payment_status,invoice_reference,receipt_reference,bank_reference_masked,approval_reference,prepared_by,approved_by,posting_date,reconciliation_status,notes
