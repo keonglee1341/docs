@@ -192,3 +192,23 @@ Matlamat besar hanya bermakna apabila diterjemahkan kepada dasar yang sah, kos y
 
 ---
 **TAMAT — PHS-BG-001**
+
+
+## 9. Cadangan semakan undang-undang bebas — Majlis Peguam Malaysia
+
+**Cadangan pihak untuk dirujuk:** Majlis Peguam Malaysia (Malaysian Bar).
+
+Cadangan ini ialah permohonan untuk mendapatkan pandangan profesional dan bebas, tertakluk kepada kesediaan Majlis Peguam, bidang kuasa serta prosedur penerimaannya. Ia tidak bermaksud Majlis Peguam telah bersetuju, melantik wakil, menyemak atau mengesahkan dokumen ini.
+
+Skop semakan yang dicadangkan:
+1. Keserasian rangka cadangan dengan Perlembagaan Persekutuan dan prinsip kedaulatan undang-undang.
+2. Pemetaan undang-undang berkaitan tadbir urus, kewangan awam, perolehan, pasaran modal, perlindungan data dan pentadbiran.
+3. Penjelasan sempadan kuasa antara kerajaan, Parlimen, badan pengawal selia, institusi kehakiman, parti politik dan sektor swasta.
+4. Perlindungan hak rakyat, pelabur, pekerja dan pihak berkepentingan, termasuk proses aduan dan remedi.
+5. Cadangan pembaikan teks, mekanisme akauntabiliti dan risiko pelaksanaan.
+
+**Kaedah:** Hantar permohonan bertulis melalui saluran rasmi Majlis Peguam selepas semakan fakta dan undang-undang awal. Sebarang kos, skop tugasan, konflik kepentingan, penerimaan dan bentuk maklum balas hendaklah dipersetujui secara bertulis.
+
+**Status rujukan:** CADANGAN — BELUM DIHANTAR / BELUM DITERIMA / BELUM DISEMAK. Tiada hubungan rasmi, pengesahan, sokongan atau endorsement Majlis Peguam dinyatakan atau tersirat.
+
+Semakan undang-undang profesional tidak menggantikan kelulusan pihak berkuasa, proses Parlimen, nasihat peguam yang dilantik atau kewajipan pematuhan undang-undang oleh pelaksana.
