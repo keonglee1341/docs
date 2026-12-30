@@ -141,3 +141,32 @@ No promise is made that Bursa Malaysia will reach a particular market capitalisa
 - Laws of Malaysia / Attorney General's Chambers: https://lom.agc.gov.my/
 
 **Document control:** Draft 1.0 | Prepared 30 December 2026 | Review status: Pending legal, regulatory, fiscal, market-structure and independent evaluation review.
+
+
+## 12. Proposed NYSE equity portfolio capital allocation target
+
+**Planning target (subject to feasibility, funding verification and investment approval):**
+- Total portfolio capital ceiling/target: **RM200,000,000,000 (MYR 200 billion)**.
+- Planned allocation count: **up to 200,000 equity positions or allocation units**.
+- Indicative arithmetic average: **RM1,000,000 per position** (RM200 billion ÷ 200,000). This is a mathematical average only, not a recommended equal-weight allocation or a commitment to invest.
+- Currency: MYR. The phrase “$200 billion MYR” is recorded as **RM200 billion**, not USD200 billion.
+- Universe: eligible NYSE-listed equities and, only where separately authorised and legally eligible, other exchange-traded equity securities. The 200,000 figure is not a claim that NYSE has 200,000 distinct listed companies; position count, security count and issuer count must be reported separately.
+
+### Allocation and control rules
+1. Confirm the source, availability, ownership and lawful transferability of capital before any deployment. Until verified, RM200 billion is a planning target only.
+2. Build a documented eligible-security universe and investment mandate; verify each ticker, listing status, instrument type, liquidity and trading access.
+3. Determine position sizes using issuer fundamentals, valuation, liquidity, volatility, correlation, concentration, currency exposure and portfolio risk limits—not a fixed RM1 million rule.
+4. Establish sector, issuer, country, currency, liquidity and counterparty limits; set exposure caps and escalation thresholds before trading.
+5. Use licensed and appropriately authorised brokers/custodians, independent valuation and reconciliation, best-execution controls, trade surveillance and audit trails.
+6. Phase deployment subject to investment committee approval, legal/compliance review, stress testing and documented risk budgets. No borrowing, leverage, derivatives or short selling unless separately approved under a specific risk mandate.
+7. Report committed capital, deployed capital, cash, market value, realised/unrealised P&L, fees, FX impact, benchmark-relative total return, drawdown and risk exposures separately.
+8. Review performance against a suitable, pre-approved benchmark and disclose that returns and capital preservation are not guaranteed.
+
+### Illustrative arithmetic only
+| Measure | Planning figure |
+|---|---:|
+| Total target capital | RM200,000,000,000 |
+| Number of planned positions / allocation units | 200,000 |
+| Simple average per position | RM1,000,000 |
+
+**Approval status:** Proposed portfolio planning parameter only. No capital availability, funding commitment, broker mandate, order, security purchase, ownership, NYSE/Bursa endorsement or regulatory approval is implied. Independent investment, legal, tax, custody, operational and compliance review is required before implementation.
