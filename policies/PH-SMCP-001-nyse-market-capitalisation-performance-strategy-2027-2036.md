@@ -170,3 +170,43 @@ No promise is made that Bursa Malaysia will reach a particular market capitalisa
 | Simple average per position | RM1,000,000 |
 
 **Approval status:** Proposed portfolio planning parameter only. No capital availability, funding commitment, broker mandate, order, security purchase, ownership, NYSE/Bursa endorsement or regulatory approval is implied. Independent investment, legal, tax, custody, operational and compliance review is required before implementation.
+
+
+## 13. Illustrative sector allocation for national-development objectives
+
+The following is a **strategic planning illustration**, not a trade instruction, approved mandate, forecast or commitment. It allocates the RM200 billion portfolio target across broad economic themes represented by eligible NYSE-listed issuers. Sector classification must be checked against the issuer's actual business mix and a consistent taxonomy before implementation.
+
+| Development theme | Indicative weight | Illustrative capital |
+|---|---:|---:|
+| Technology, semiconductors, software and cybersecurity | 14% | RM28 billion |
+| Infrastructure, engineering and industrial services | 12% | RM24 billion |
+| Energy, power generation, grid and utilities | 10% | RM20 billion |
+| Healthcare, medical technology and life sciences | 10% | RM20 billion |
+| Advanced manufacturing and automation | 10% | RM20 billion |
+| Financial services and market infrastructure | 8% | RM16 billion |
+| Telecommunications and digital infrastructure | 7% | RM14 billion |
+| Food, agriculture and supply-chain technology | 7% | RM14 billion |
+| Transport, logistics and ports | 7% | RM14 billion |
+| Materials, minerals and industrial inputs | 5% | RM10 billion |
+| Consumer essentials and retail infrastructure | 5% | RM10 billion |
+| Education, skills and workforce development | 5% | RM10 billion |
+| **Total** | **100%** | **RM200 billion** |
+
+### National-development link and limits
+
+- Buying an already-issued share on the secondary market generally transfers ownership between investors; it does **not** automatically send the purchase money to the company or finance a Malaysian development project.
+- A demonstrable direct financing link may arise through eligible primary offerings, rights issues or other properly structured investments where proceeds are raised by the issuer and the disclosed use of proceeds is consistent with the mandate.
+- For each proposed investment, document the issuer's actual Malaysia exposure, project location, capital expenditure, employment and skills contribution, supply-chain links, environmental/social risks, governance and measurable outcomes. Do not infer national benefit solely from a sector label or company name.
+- Any investment vehicle or project-finance arrangement must be separately assessed for Malaysian and US securities, licensing, tax, foreign-investment, sanctions, AML/CFT, custody and reporting requirements.
+- Avoid political direction of individual trades or issuer selection. Apply independent investment approval, conflict controls, best execution and transparent reporting.
+
+### Portfolio guardrails and staged deployment
+
+1. Treat the sector weights as initial policy ranges for research, not fixed minimums. The investment committee may hold cash or reduce exposure when valuations, liquidity, governance or risk conditions do not meet the mandate.
+2. Set issuer, sector, country, currency, liquidity and counterparty concentration limits before deployment. No single issuer should be assumed to receive the arithmetic average allocation.
+3. Define risk budgets, drawdown escalation, stress tests, liquidity/exit capacity, FX treatment and benchmark before any investment.
+4. Deploy only in approved tranches after capital verification, due diligence, legal/compliance clearance and custody/broker readiness.
+5. Publish quarterly allocation, committed/deployed/uninvested capital, fees, FX impact, total return, benchmark-relative return, drawdown and verified development indicators.
+6. Independently audit portfolio assets, cash, beneficial ownership, transactions, valuation and reported development outcomes.
+
+**Readiness:** Conceptual allocation only. No security list, ticker selection, valuation work, live market-data review, funding verification, order or transaction has been completed. The portfolio is not implementation-ready.
