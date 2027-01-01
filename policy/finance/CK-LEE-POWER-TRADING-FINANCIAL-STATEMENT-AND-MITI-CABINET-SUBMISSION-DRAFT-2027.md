@@ -3,7 +3,8 @@
 ### Untuk perhatian MITI Malaysia dan pertimbangan saluran Kerajaan yang berkenaan
 
 **Status dokumen:** Draf syarikat untuk semakan dan pengesahan  
-**Tarikh penyediaan:** 1 Januari 2027  
+**Tarikh penyediaan:** 1 Januari 2027
+**Tempoh pelaporan kewangan utama:** 1 Januari 2026 – 31 Disember 2026  
 **Tempoh rancangan:** 2027–2036  
 **Sasaran strategik:** RM1 trilion jualan eksport terkumpul (aspirasi perancangan, belum disahkan)
 
@@ -40,7 +41,7 @@ Syarikat memahami bahawa sebarang bantuan, penyertaan program, sokongan, pembiay
 |---|---|
 | Nama entiti | CK LEE POWER TRADING SDN. BHD. |
 | Nombor pendaftaran SSM | Untuk disahkan dengan profil SSM terkini |
-| Tempoh akaun | Tahun kewangan 2026 dan/atau tempoh terkini, perlu disahkan |
+| Tempoh akaun | 1 Januari 2026 – 31 Disember 2026; tertakluk kepada pengesahan tarikh tutup akaun syarikat |
 | Modal berbayar | Belum disahkan melalui rekod korporat terkini |
 | Hasil / pendapatan | Belum disahkan melalui lejar dan penyata kewangan |
 | Tunai dan baki bank | Belum disahkan melalui penyata bank dan rekonsiliasi |
@@ -54,7 +55,7 @@ Syarikat memahami bahawa sebarang bantuan, penyertaan program, sokongan, pembiay
 ### Dokumen bukti yang perlu dilampirkan
 1. Profil syarikat SSM terkini dan maklumat pengarah;
 2. Penyata kewangan beraudit terkini, jika tersedia;
-3. Akaun pengurusan dan imbangan duga bagi tempoh semasa;
+3. Akaun pengurusan dan imbangan duga bagi tahun kewangan 2026;
 4. Penyata bank dan rekonsiliasi bank;
 5. Lejar jualan, belian, penghutang dan pemiutang;
 6. Senarai pinjaman, liabiliti, cagaran dan komitmen;
